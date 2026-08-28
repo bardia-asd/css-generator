@@ -1,1 +1,1 @@
-export { default } from "./Gradient";
+export { default } from "./GradientGenerator";

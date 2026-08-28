@@ -1,8 +1,8 @@
 import { createBrowserRouter, Navigate } from "react-router";
 import AppLayout from "@/components/layout/AppLayout";
-import Gradient from "@/page/gradient";
-import Shadow from "@/page/shadow";
-import Radius from "@/page/radius";
+import GradientGenerator from "@/page/gradient";
+import ShadowGenerator from "@/page/shadow";
+import RadiusGenerator from "@/page/radius";
 
 export const routes = createBrowserRouter([
     {
@@ -10,9 +10,9 @@ export const routes = createBrowserRouter([
         element: <AppLayout />,
         children: [
             { index: true, element: <Navigate to="/gradient" replace /> },
-            { path: "gradient", element: <Gradient /> },
-            { path: "shadow", element: <Shadow /> },
-            { path: "radius", element: <Radius /> },
+            { path: "gradient", element: <GradientGenerator /> },
+            { path: "shadow", element: <ShadowGenerator /> },
+            { path: "radius", element: <RadiusGenerator /> },
         ],
     },
 ]);
