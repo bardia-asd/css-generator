@@ -101,7 +101,7 @@
     --destructive-foreground: oklch(0.98 0 0);
 
     /* UI */
-    --border: oklch(0.91 0.004 250);
+    --border: oklch(90.907% 0.00472 258.611);
     --input: oklch(0.91 0.004 250);
     --ring: var(--primary);
 
