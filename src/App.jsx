@@ -1,11 +1,17 @@
-import { Input } from "./components/ui/input";
-import { Label } from "./components/ui/label";
+import { useState } from "react";
+import { Slider } from "./components/ui/slider";
 
 const App = () => {
+    const [radius, setRadius] = useState(8);
+
     return (
         <div className="p-5 max-w-md">
-            <Label>TL</Label>
-            <Input type="number" />
+            <Slider
+                min={0}
+                max={32}
+                defaultValue={[radius]}
+                onChange={(e) => setRadius(Number(e.target.value))}
+            />
         </div>
     );
 };
