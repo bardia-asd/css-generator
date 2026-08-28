@@ -1,18 +1,20 @@
 import { useState } from "react";
-import { Slider } from "./components/ui/slider";
+import { ToggleGroup, ToggleGroupItem } from "./components/ui/toggle-group";
 
 const App = () => {
-    const [radius, setRadius] = useState(8);
+    const [unit, setUnit] = useState("px");
 
     return (
-        <div className="p-5 max-w-md">
-            <Slider
-                min={0}
-                max={32}
-                defaultValue={[radius]}
-                onChange={(e) => setRadius(Number(e.target.value))}
-            />
-        </div>
+        <ToggleGroup
+            type="single"
+            value={unit}
+            onValueChange={(value) => {
+                if (value) setUnit(value);
+            }}>
+            <ToggleGroupItem value="px">px</ToggleGroupItem>
+            <ToggleGroupItem value="rem">rem</ToggleGroupItem>
+            <ToggleGroupItem value="%">%</ToggleGroupItem>
+        </ToggleGroup>
     );
 };
 
