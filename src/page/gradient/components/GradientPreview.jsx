@@ -1,5 +1,5 @@
 import PropTypes from "prop-types";
-import { getGradientCSS } from "@/generators/gradient";
+import { getGradientValue } from "@/generators/gradient";
 
 const GRADIENT_TYPES = {
     // Map each gradient type to its corresponding CSS function.
@@ -14,7 +14,7 @@ const GradientPreview = ({ state }) => {
             {/* Live preview of the generated gradient */}
             <div
                 className="size-52 rounded-xl transition-colors duration-100"
-                style={getGradientCSS(state)}
+                style={{ background: getGradientValue(state) }}
             />
 
             {/* Display the CSS gradient function used by the preview */}

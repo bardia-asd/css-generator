@@ -25,7 +25,7 @@ const TabsList = forwardRef(({ children, className = "", ...props }, ref) => {
             ref={ref}
             className={cn(
                 // Base tab list styles
-                "inline-flex h-9 items-center justify-center rounded-full bg-muted text-muted-foreground",
+                "inline-flex h-9 items-center justify-center rounded-md bg-muted text-muted-foreground",
 
                 // Allow consumers to override or extend the default styles
                 className,

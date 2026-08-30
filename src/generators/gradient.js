@@ -1,4 +1,4 @@
-export const getGradientCSS = (state) => {
+export const getGradientValue = (state) => {
     const { type, angle, colors } = state;
 
     const colorStops = colors
@@ -7,19 +7,41 @@ export const getGradientCSS = (state) => {
 
     switch (type) {
         case "linear":
-            return {
-                background: `linear-gradient(${angle}deg, ${colorStops})`,
-            };
+            return `linear-gradient(${angle}deg, ${colorStops})`;
 
         case "radial":
-            return { background: `radial-gradient(circle, ${colorStops})` };
+            return `radial-gradient(circle, ${colorStops})`;
 
         case "conic":
-            return {
-                background: `conic-gradient(from ${angle}deg, ${colorStops})`,
-            };
+            return `conic-gradient(from ${angle}deg, ${colorStops})`;
 
         default:
-            return {};
+            return "";
+    }
+};
+
+export const getGradientCSS = (state) => {
+    return `background: ${getGradientValue(state)};`;
+};
+
+export const getGradientTailwind = (state) => {
+    const { type, angle, colors } = state;
+
+    const colorStops = colors
+        .map(({ color, position }) => `${color}_${position}%`)
+        .join(",");
+
+    switch (type) {
+        case "linear":
+            return `bg-[linear-gradient(${angle}deg,${colorStops})]`;
+
+        case "radial":
+            return `bg-[radial-gradient(${colorStops})]`;
+
+        case "conic":
+            return `bg-[conic-gradient(from_${angle}deg,${colorStops})]`;
+
+        default:
+            return "";
     }
 };

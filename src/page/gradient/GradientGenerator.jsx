@@ -1,7 +1,11 @@
-import ToolLayout from "@/components/layout/ToolLayout";
-import GradientControls from "./components/GradientControls";
 import { useState } from "react";
+
+import ToolLayout from "@/components/layout/ToolLayout";
+import CodeOutput from "@/components/shared/CodeOutput";
+import GradientControls from "./components/GradientControls";
 import GradientPreview from "./components/GradientPreview";
+
+import { getGradientCSS, getGradientTailwind } from "@/generators/gradient";
 
 const initialGradientState = {
     type: "linear",
@@ -65,7 +69,12 @@ const GradientGenerator = () => {
                 />
             }
             preview={<GradientPreview state={state} />}
-            output={<div>Code Output</div>}
+            output={
+                <CodeOutput
+                    css={getGradientCSS(state)}
+                    tailwind={getGradientTailwind(state)}
+                />
+            }
         />
     );
 };
