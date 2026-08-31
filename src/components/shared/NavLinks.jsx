@@ -1,13 +1,13 @@
 import { NavLink } from "react-router";
-import { Blend, Square, CornerDownRight } from "lucide-react";
+import { Blend, Radius, Layers2 } from "lucide-react";
 import { cn } from "@/utils/utils";
 
 // Navigation items for the available CSS generator tools.
 // Each item defines its label, route, and icon.
 const navItems = [
     { label: "Gradient", path: "/gradient", icon: Blend },
-    { label: "Shadow", path: "/shadow", icon: Square },
-    { label: "Radius", path: "/radius", icon: CornerDownRight },
+    { label: "Shadow", path: "/shadow", icon: Layers2 },
+    { label: "Radius", path: "/radius", icon: Radius },
 ];
 
 const NavLinks = () => {
