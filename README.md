@@ -1,19 +1,96 @@
-# React + Vite
+# CSS Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A browser-based tool for creating CSS styles visually and generating ready-to-use CSS or Tailwind CSS code. Customize styles using interactive controls, preview the results in real time, and copy the generated code directly into your project.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Gradient Generator:** Create linear gradients, adjust angles, and add, edit, or remove color stops.
+- **Box Shadow Generator:** Customize shadow layers, offsets, blur, spread, color, opacity, and inset shadows.
+- **Border Radius Generator:** Set a uniform border radius or customize each corner independently.
+- **Live Preview:** See your styles update as you adjust the controls.
+- **Multiple Output Formats:** Switch between standard CSS and Tailwind CSS.
+- **Copy to Clipboard:** Copy generated code with one click.
+- **Theme Support:** Includes light and dark theme styling.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- [React 19](https://react.dev/)
+- [Vite](https://vite.dev/)
+- [Tailwind CSS 4](https://tailwindcss.com/)
+- [React Router](https://reactrouter.com/)
+- [Radix UI](https://www.radix-ui.com/)
+- [Lucide React](https://lucide.dev/)
+- [Oxlint](https://oxc.rs/)
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## Getting Started
 
-## Expanding the Oxlint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- [Node.js](https://nodejs.org/)
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/bardia-asd/css-generator.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd css-generator
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server. |
+| `npm run build` | Build the application for production. |
+| `npm run preview` | Preview the production build locally. |
+| `npm run lint` | Run Oxlint. |
+
+## How to Use
+
+1. Choose a generator: Gradient, Shadow, or Radius.
+2. Adjust the available controls to customize your style.
+3. View the changes in the live preview.
+4. Select **CSS** or **Tailwind** in the output panel.
+5. Click **Copy to clipboard** to copy the generated code.
+6. Paste the code into your project.
+
+## Project Structure
+
+```text
+src/
+├── components/   # Shared layout and UI components
+├── generators/   # CSS and Tailwind generation logic
+├── hooks/        # Reusable React hooks
+├── page/
+│   ├── gradient/ # Gradient generator
+│   ├── shadow/   # Box shadow generator
+│   └── radius/   # Border radius generator
+├── routes/       # Application routes
+├── App.jsx
+└── main.jsx
+```
+
+## License
+
+No license has been specified for this repository yet.
